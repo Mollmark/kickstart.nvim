@@ -840,46 +840,48 @@ require('lazy').setup({
     --'neanias/everforest-nvim',
     --'diegoulloao/neofusion.nvim',
     --'catppuccin/nvim',
-    'dgox16/oldworld.nvim',
+    --'dgox16/oldworld.nvim',
+    'bluz71/vim-moonfly-colors',
     --'cpwrs/americano.nvim',
     priority = 1000, -- Make sure to load this before all the other start plugins.
+    name = 'moonfly',
     config = function()
       -- Load the colorscheme here.
       -- Like many other themes, this one has different styles, and you could load
       -- any other, such as 'tokyonight-storm', 'tokyonight-moon', or 'tokyonight-day'
-      require('oldworld').setup {
-        terminal_colors = true, -- enable terminal colors
-        variants = 'oled', -- Two variants availables: default and cooler
-        styles = { -- You can pass the style using the format: style = true
-          comments = { italic = true }, -- style for comments
-          keywords = {}, -- style for keywords
-          identifiers = {}, -- style for identifiers
-          functions = {}, -- style for functions
-          variables = {}, -- style for variables
-          booleans = {}, -- style for booleans
-        },
-        integrations = { -- You can disable/enable integrations
-          alpha = true,
-          cmp = true,
-          flash = true,
-          gitsigns = true,
-          hop = false,
-          indent_blankline = true,
-          lazy = true,
-          lsp = true,
-          markdown = true,
-          mason = true,
-          navic = false,
-          neo_tree = true,
-          neorg = true,
-          noice = true,
-          notify = true,
-          rainbow_delimiters = true,
-          telescope = true,
-          treesitter = true,
-        },
-        highlight_overrides = {},
-      }
+      -- require('oldworld').setup {
+      --   terminal_colors = true, -- enable terminal colors
+      --   variants = 'oled', -- Two variants availables: default and cooler
+      --   styles = { -- You can pass the style using the format: style = true
+      --     comments = { italic = true }, -- style for comments
+      --     keywords = {}, -- style for keywords
+      --     identifiers = {}, -- style for identifiers
+      --     functions = {}, -- style for functions
+      --     variables = {}, -- style for variables
+      --     booleans = {}, -- style for booleans
+      --   },
+      --   integrations = { -- You can disable/enable integrations
+      --     alpha = true,
+      --     cmp = true,
+      --     flash = true,
+      --     gitsigns = true,
+      --     hop = false,
+      --     indent_blankline = true,
+      --     lazy = true,
+      --     lsp = true,
+      --     markdown = true,
+      --     mason = true,
+      --     navic = false,
+      --     neo_tree = true,
+      --     neorg = true,
+      --     noice = true,
+      --     notify = true,
+      --     rainbow_delimiters = true,
+      --     telescope = true,
+      --     treesitter = true,
+      --   },
+      --   highlight_overrides = {},
+      -- }
       -- require('americano').setup {
       --   terminal = true, -- Set terminal colors
       --   overrides = {}, -- Override americano highlight groups
@@ -955,7 +957,9 @@ require('lazy').setup({
       --   },
       -- }
 
-      vim.cmd 'colorscheme oldworld'
+      vim.cmd 'colorscheme moonfly'
+      vim.g.moonflyUnderlineMatchParen = true
+      vim.g.moonflyNormalFloat = true
       -- vim.cmd 'highlight TelescopeBorder guibg=none'
       -- vim.cmd 'highlight TelescopeTitle guibg=none'
       -- vim.cmd 'highlight TelescopePrompt guibg=none'
@@ -972,7 +976,8 @@ require('lazy').setup({
       --vim.api.nvim_set_hl(0, 'GitSignsCurrentLineBlame', { bg = 'none' })
       --vim.api.nvim_set_hl(0, 'GitSignsCurrentLineBlame', { fg = '#625f5f' })
       --vim.api.nvim_set_hl(0, 'Whitespace', { fg = '#373434' })
-      vim.api.nvim_set_hl(0, 'NoiceCmdlinePopup', { bg = '#161617' })
+      --vim.api.nvim_set_hl(0, 'MoonflyEmerald', { fg = '#ffffff' })
+      --      vim.api.nvim_set_hl(0, 'NoiceCmdlinePopup', { bg = '#161617' })
       -- You can configure highlights by doing something like:
       -- vim.cmd.hi 'Comment gui=none'
       --vim.cmd.hi 'Normal guibg=none'

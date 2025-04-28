@@ -5,7 +5,7 @@ local M = {
     'luarocks.nvim', -- this is it.
     -- "nvim-treesitter/nvim-treesitter",
     -- "nvim-treesitter/nvim-treesitter-textobjects",
-    -- "nvim-cmp",
+    'nvim-cmp',
     -- "nvim-lua/plenary.nvim",
   },
   -- build = ":Neorg sync-parsers", -- and delete this line.

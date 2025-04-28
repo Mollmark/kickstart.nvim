@@ -4,7 +4,7 @@ return {
   config = function()
     require('lualine').setup {
       options = {
-        theme = 'oldworld',
+        theme = 'moonfly',
       },
       sections = {
         lualine_c = {

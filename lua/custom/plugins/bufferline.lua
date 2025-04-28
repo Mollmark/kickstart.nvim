@@ -1,7 +1,7 @@
 return {
   'akinsho/bufferline.nvim',
   version = '4.6.1',
-  after = 'oldworld',
+  after = 'moonfly',
   dependencies = 'nvim-tree/nvim-web-devicons',
   config = function()
     require('bufferline').setup {
