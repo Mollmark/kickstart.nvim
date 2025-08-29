@@ -115,6 +115,7 @@ vim.opt.mouse = 'a'
 
 -- Don't show the mode, since it's already in the status line
 vim.opt.showmode = false
+vim.opt.cmdheight = 0
 
 -- Sync clipboard between OS and Neovim.
 --  Remove this option if you want your OS clipboard to remain independent.
@@ -592,6 +593,7 @@ require('lazy').setup({
             'javascriptreact',
             'typescript',
             'typescriptreact',
+            'tsx',
           },
         },
         cssls = {},
@@ -841,10 +843,12 @@ require('lazy').setup({
     --'diegoulloao/neofusion.nvim',
     --'catppuccin/nvim',
     --'dgox16/oldworld.nvim',
-    'bluz71/vim-moonfly-colors',
+    --'bluz71/vim-moonfly-colors',
+    --'rebelot/kanagawa.nvim',
     --'cpwrs/americano.nvim',
+    'rose-pine/neovim',
     priority = 1000, -- Make sure to load this before all the other start plugins.
-    name = 'moonfly',
+    name = 'rose-pine',
     config = function()
       -- Load the colorscheme here.
       -- Like many other themes, this one has different styles, and you could load
@@ -893,6 +897,16 @@ require('lazy').setup({
       --     dark = 'mocha',
       --   },
       --   transparent_background = true, -- disables setting the background color.
+      --require('kanagawa').setup {
+      --  compile = false, -- enable compiling the colorscheme
+      --  undercurl = true, -- enable undercurls
+      --  commentStyle = { italic = true },
+      --  functionStyle = {},
+      --  keywordStyle = { italic = true },
+      --  statementStyle = { bold = true },
+      --  typeStyle = {},
+      --  transparent = false,
+      --}
       --   show_end_of_buffer = false, -- shows the '~' characters after the end of buffers
       --   term_colors = false, -- sets terminal colors (e.g. `g:terminal_color_0`)
       --   dim_inactive = {
@@ -956,10 +970,16 @@ require('lazy').setup({
       --     -- For more plugins integrations please scroll down (https://github.com/catppuccin/nvim#integrations)
       --   },
       -- }
+      require('rose-pine').setup {
+        variant = 'moon',
+        styles = {
+          transparency = true,
+        },
+      }
 
-      vim.cmd 'colorscheme moonfly'
-      vim.g.moonflyUnderlineMatchParen = true
-      vim.g.moonflyNormalFloat = true
+      vim.cmd 'colorscheme rose-pine' --wave dragon or lotus
+      --vim.g.moonflyUnderlineMatchParen = true
+      --vim.g.moonflyNormalFloat = true
       -- vim.cmd 'highlight TelescopeBorder guibg=none'
       -- vim.cmd 'highlight TelescopeTitle guibg=none'
       -- vim.cmd 'highlight TelescopePrompt guibg=none'
